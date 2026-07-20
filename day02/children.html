@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자식 자손 선택자</title>
+    <style>
+        div > strong {
+            color: blue;
+        }
+        a > span {
+            color: pink;
+        }
+
+        div a {color: green;}
+
+        em > i {color: purple;}
+        em i {color: red;}
+        ul > li {color: pink;}
+        div li {font-size:30px;}
+    </style>
+</head>
+<body>
+    <h1>자식 자손 선택자</h1>
+    <div>첫 번째 그룹
+        <strong>
+            strong 
+                <a href="#">
+                    a 
+                    <span>
+                        span
+                    </span>
+                </a>     
+        </strong>
+        <em>
+            em 
+            <i>
+                i
+                <a href="#">
+                    a
+                </a>
+            </i>
+            </em>
+        </em>
+    </div>
+    <hr />
+    <div>
+        두 번째 그룹
+        <ul>
+            <li>ul태그의 자식</li>
+            <li>ul태그의 자식</li>
+            <li>ul태그의 자식</li>
+        </ul>
+        <ol>
+            <li>ol태그의 자식</li>
+            <li>ol태그의 자식</li>
+            <li>ol태그의 자식</li>
+        </ol>
+    </div>
+</body>
+</html>

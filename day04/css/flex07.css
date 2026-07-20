@@ -1,0 +1,41 @@
+.box-wrapper {
+    display: inline-flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    height: 510px;
+    /* width: 510px; */
+    gap: 10px;
+    padding: 20px;
+    border: solid 3px black;
+}
+.green {
+    width: 300px;
+    height: 200px;
+    background-color: green;
+}
+.yellow {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+}
+.pink {
+    width: 300px;
+    height: 300px;
+    background-color: palevioletred;
+}
+
+.purple {
+    width: 200px;
+    height: 90px;
+    background-color: blueviolet;
+}
+
+.purplewrapper {
+    width:100px;
+    height:300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+

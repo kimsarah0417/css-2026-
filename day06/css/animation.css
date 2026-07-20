@@ -1,0 +1,15 @@
+
+.loopy {
+    animation: my-animation 2s cubic-bezier(0.04, 0.24, 0, 1.22);
+}
+
+@keyframes my-animation {
+    from {
+        transform: translate(0,1000px);
+    }
+
+    to{
+        transform: tranlate(0,0);
+    }
+    
+}

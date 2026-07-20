@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>형제 요소 선택자</title>
+    <style>
+        /* .point {
+            color: red;
+        }
+        ul > li:nth-child(6) { color: blue;}
+
+        ul > li:first-child {
+            color: purple; 
+        }
+        ul > li:last-child {
+            color: green; 
+        } */
+        ul > li:nth-child(-n+3) {
+            color: purple;
+        }
+        
+        ul > li:nth-child(n+6) {
+            color: orange;
+        }
+        ul > li:nth-child(n+3):nth-child(-n+7) {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <ul class="list">
+        <li>1번 째 자식</li>
+        <li>2번 째 자식</li>
+        <li>3번 째 자식</li>
+        <li>4번 째 자식</li>
+        <li>5번 째 자식</li>
+        <li class="point">6번 째 자식</li>
+        <li>7번 째 자식</li>
+        <li>8번 째 자식</li>
+    </ul>
+</body>
+</html>

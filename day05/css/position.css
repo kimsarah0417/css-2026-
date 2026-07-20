@@ -1,0 +1,22 @@
+.container {
+    position: relative;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+}
+
+.box1 {
+    background-color: pink;
+    z-index: 2;
+}
+
+.box2 {
+    background-color: green;
+}
+
+.box3 {
+    background-color: orange;
+}

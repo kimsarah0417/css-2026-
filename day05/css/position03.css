@@ -1,0 +1,29 @@
+.content {
+    height: 500px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+}
+
+.box1 {
+    background-color: orange;
+    position: sticky;
+    top: 50px;
+}
+
+.box2 {
+    background-color: pink;
+}
+
+.box3 {
+    background-color: aquamarine;
+}
+
+.box4 {
+    background-color: orangered;
+}
+
+.box5 {
+    background-color: red;}

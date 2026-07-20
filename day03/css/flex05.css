@@ -1,0 +1,30 @@
+*   {font-family: "Pretendard";
+    font-size: 16px;}
+.itemset {
+        display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 450px
+}
+.itemset img {
+    width: 200px;
+    border-radius: 6px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 200px;
+    gap: 10px;
+    margin: 10px;
+}
+
+.titlewrap { 
+    display: flex;
+    width: 400px;}
+
+.percent {
+    color: #00c4c4;
+    font-weight: 700;
+}

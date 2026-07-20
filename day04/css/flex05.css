@@ -1,0 +1,19 @@
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: orange;
+}
+
+:root {
+--n: 10px;
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: calc(400px + var(--n));
+    padding: var(--n);
+    border: solid 3px black;
+}

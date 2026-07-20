@@ -1,0 +1,35 @@
+*   {font-family: "Pretendard";
+    font-size: 12px;}
+
+.topline div, .endline div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* margin: 0 50px; */
+}
+
+.iconset > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 750px;
+    /* margin-bottom: 20px; */
+    /* gap: 100px; */
+    justify-content: space-evenly;
+}
+
+.iconset {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+div img { 
+    width: 47px;
+    margin-bottom: 5px;
+    ;}
+
+iconfullset {
+    display: flex;
+    gap: 60px;
+}

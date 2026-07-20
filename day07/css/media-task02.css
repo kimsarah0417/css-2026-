@@ -1,0 +1,60 @@
+.container {
+    padding: 200px;
+    position: relative;
+}
+img { opacity: 0;
+    position: absolute;
+    width: 200px;
+}
+/* .ganadi{
+    position: fixed;
+    top: calc(50%-100px);
+    left: calc(50%-100px);
+} */
+.spinner {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+@keyframes spinning {
+    from{transform: translate(-50%,-50%) rotate(0deg)}
+    to{transform: translate(-50%,-50%) rotate(720deg)}
+    
+}
+
+@keyframes hopping {
+    0%{transform: translate(0,0);}
+    50%{transform: translate(0px,-200px);}
+    100%{transform: translate(0,0);}
+}
+
+@media screen and (min-width:345px) and (max-width: 767px) {
+    .ganadi {
+        opacity: 1;
+        animation: hopping 1s ease-in infinite;}
+    /* .spinner {opacity: 0;}
+    .twinkle {opacity: 0;} */
+}
+
+@media screen and (min-width:768px) and (max-width: 1279px) {
+    /* .ganadi {opacity: 0;}
+    .twinkle {opacity: 0;} */
+    .spinner {
+        animation: spinning 2s linear infinite;
+        opacity: 1;
+    }
+}
+
+@media screen and (min-width:1280px) {
+    /* .spinner {opacity: 0;}
+    .ganadi {opacity: 0;} */
+    .twinkle {
+        opacity: 1;
+    }
+    .twinkle:hover {
+        transform: scale(1.5);
+        transition: all 2s;
+    }    
+}
